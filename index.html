@@ -955,7 +955,7 @@ html,body{margin:0;padding:0;}
           </div>
           <h2 style="font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(24px,3.2vw,36px);letter-spacing:-0.02em;margin:0 0 8px;line-height:1.1;">Skin Spotlight</h2>
           <div style="font-family:'Sora',sans-serif;font-weight:600;font-size:clamp(17px,1.8vw,20px);color:#f7c9d8;margin:0 0 16px;">From your daily routine to clinical choices.</div>
-          <p style="font-size:16px;line-height:1.65;color:rgba(255,255,255,.9);margin:0 0 14px;max-width:500px;">Three expert sessions that take you from your everyday routine to professional treatments and cosmetic surgery, plus a 21 day Skincare Challenge to turn what you learn into a routine that sticks.</p>
+          <p style="font-size:16px;line-height:1.65;color:rgba(255,255,255,.9);margin:0 0 14px;max-width:500px;">Four expert sessions that take you from your everyday routine to professional treatments, cosmetic surgery and hair care, plus a 21 day Skincare Challenge to turn what you learn into a routine that sticks.</p>
           <p style="font-size:14.5px;line-height:1.6;color:rgba(255,255,255,.75);margin:0 0 24px;max-width:500px;">No membership needed. Buy it on its own and join every session live. All times Eastern.</p>
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;">
             <span onClick="{{ skinPass.go }}" style="cursor:pointer;display:inline-flex;align-items:center;gap:12px;background:#f7c9d8;color:#3a1526;font-family:'Sora',sans-serif;font-weight:700;font-size:15.5px;padding:15px 26px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);">Get the Skin Spotlight<span style="font-weight:800;font-size:17px;">{{ skinPass.price }}</span></span>
@@ -1781,15 +1781,15 @@ class Component extends DCLogic {
         events: [
         { d: 7,  time: '3–4 PM', type: 'science',   host: 'Damoon',     title: 'Science in Review: From Evidence to Practice' },
         { d: 3,  time: '5–6 PM', type: 'dorehami',  host: 'Sarv & Ors', title: 'Dorehami: Everyday Parenting Challenges', rec: false },
-        { d: 4,  time: '5–6 PM', type: 'liveroom',  host: '',           title: 'Finance Live Room: Practical Financial Goal Setting', rec: true, spot: 'money' },
-        { d: 6,  time: '3–4 PM', type: 'career',    host: 'Hoda',       title: 'Career Lab: When Life Changes Your Career Plans', note: 'Navigating circumstances outside our control',
+        { d: 4,  time: '4–5 PM', type: 'liveroom',  host: '',           title: 'Finance Live Room: Practical Financial Goal Setting', rec: true, spot: 'money' },
+        { d: 6,  time: '5–6 PM', type: 'career',    host: 'Hoda',       title: 'Career Lab: When Life Changes Your Career Plans', note: 'Navigating circumstances outside our control',
           desc: 'Sometimes life rewrites the plan for you. How to navigate the circumstances outside our control and still move your career forward.' },
         { d: 10, time: '5–6 PM', type: 'spotlight', host: '',           title: 'Skincare: Understanding Professional Treatments', note: 'Skin spotlight · Clinical skincare', spot: 'skin' },
         { d: 11, time: '5–6 PM', type: 'cooking',   host: 'Shervin',    title: 'Cooking with Shervin: The Christmas Table', faTitle: 'آشپزی با شروین: سفرهٔ کریسمس', note: 'Christmas themed cooking' },
         { d: 12, time: '1–2 PM', type: 'liveroom',  host: '',           title: 'The Skincare Exchange: Botox, Fillers & Lasers', note: 'Member-to-Member: Experiences, Results & Regrets · 2 of 3', desc: 'Member-to-Member: Experiences, Results & Regrets', rec: true, spot: 'skin' },
         { d: 13, time: '3–4 PM', type: 'mentor',    host: 'Negin, Padideh & Mehdi', title: 'Mentorship: Difficult Conversations at Work', note: 'Workplace conversations and politics' },
         { d: 18, time: '8–9 PM', type: 'liveroom',  host: '',           title: 'Finance Live Room: Financial Fears and Freedom', rec: true, spot: 'money' },
-        { d: 18, time: '1–2 PM', type: 'goals',     host: '',           title: 'Planning Your Year Ahead', note: 'New Year goal setting' },
+        { d: 18, time: '12–1 PM', type: 'goals',     host: '',           title: 'Planning Your Year Ahead', note: 'New Year goal setting' },
         { d: 18, time: '5–6 PM', type: 'liveroom',  host: '',           title: 'Skin Live Room', spot: 'skin' },
         { d: 21, type: 'challenge', title: 'Digital Detox Begins', weeks: 2 },
       ] },
@@ -1801,6 +1801,7 @@ class Component extends DCLogic {
         { d: 8,  time: '5–6 PM',  type: 'cooking',   host: 'Shervin', title: 'Cooking with Shervin', faTitle: 'آشپزی با شروین' },
         { d: 11, type: 'challenge', title: 'Skincare Challenge Begins', weeks: 3, spot: 'skin', sub: 'Building a consistent routine', desc: 'Build a consistent routine with small daily prompts for your morning or evening routine and a quick check in, with members doing it right beside you. By the end, it runs on its own.' },
         { d: 13, time: '3–4 PM',  type: 'science',   host: 'Damoon',  title: 'Science in Review: From Evidence to Practice' },
+        { d: 15, time: '1:30–2:30 PM', type: 'spotlight', host: '',   title: 'Hair Care', note: 'Skin spotlight', spot: 'skin' },
         { d: 15, time: '7–8 PM',  type: 'mentor',    host: 'Farahnaz, Razieh & Kamyar', title: 'Mentorship: Should I Stay or Move On?', note: 'Career decisions and next steps' },
         { d: 16, time: '12–1 PM', type: 'career',    host: 'Hoda',    title: 'Career Lab: When Work and Family Meet', note: 'How children and relationships affect our careers',
           desc: 'Children, partners and family life all shape a career. How to make room for both, and talk about it honestly at work.' },
@@ -2023,9 +2024,9 @@ class Component extends DCLogic {
         title: 'Skin: From Knowledge to Routine',
         format: 'Spotlight · Expert series',
         season: 'Season two · Skin',
-        partsLabel: '3 expert sessions + Live Rooms',
+        partsLabel: '4 expert sessions + Live Rooms',
         date: 'November to January',
-        desc: 'Three expert sessions take you from an everyday routine to professional treatments and cosmetic surgery questions. In three Live Rooms, members share what has really worked for them, and a 21 day challenge turns your routine into a habit.',
+        desc: 'Four expert sessions take you from an everyday routine to professional treatments, cosmetic surgery and hair care questions. In three Live Rooms, members share what has really worked for them, and a 21 day challenge turns your routine into a habit.',
         months: skinMonths,
       },
     };
@@ -2369,7 +2370,7 @@ class Component extends DCLogic {
           dot: isCh ? '#a8451f' : '#7a4f8a', kind: isCh ? 'Challenge' : 'Live Room',
         };
       });
-    // ---- Skin Spotlight: 3 expert sessions + the Skincare Challenge, $100 standalone ----
+    // ---- Skin Spotlight: 4 expert sessions + the Skincare Challenge, $100 standalone ----
     const skinSpotUrl = 'https://ancient-roots-circle.circle.so/checkout/skin-spotlight';
     const skinPassItems = scheduleMonths.reduce((a, m) => a.concat(m.events.filter(e => e.spot === 'skin' && (e.type === 'spotlight' || e.type === 'challenge'))), [])
       .sort((x, y) => x.ts - y.ts).map(e => {
