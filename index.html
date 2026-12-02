@@ -2198,7 +2198,6 @@ class Component extends DCLogic {
       { title: 'Community access', desc: 'A welcoming space hosted on Circle, active every day of the week.' },
       { title: 'Resource library', desc: 'Recipes, guides, and templates that keep growing month over month.' },
       { title: 'Session recordings', desc: 'Miss a live? Catch the recorded sessions on your own schedule.' },
-      { title: 'HodaFit discounts', desc: '20–25% off wellness plans, depending on your tier.' },
       { title: 'Monthly roadmap', desc: 'Always know what is coming next and never miss a favorite topic.' },
       { title: 'Members-only events', desc: 'Seasonal celebrations and meetups made for the diaspora.' },
     ];
@@ -2316,12 +2315,12 @@ class Component extends DCLogic {
       {
         id: 'basic', name: 'Juniper', monthly: basicPrice, annual: Math.round(basicPrice * 12 * 0.85), cta: 'Choose Juniper',
         blurb: 'The full ARC cooking and community experience.',
-        features: ['All cooking workshops and monthly Q&A sessions', 'Science in Review, Yoga & the Mobility & Fitness Q&A', 'Monthly Dorehami circles', 'Featured recipes every month', 'Full community conversations', 'Session recordings & resources', '20% off HodaFit Workout Plans'],
+        features: ['All cooking workshops and monthly Q&A sessions', 'Science in Review, Yoga & the Mobility & Fitness Q&A', 'Monthly Dorehami circles', 'Featured recipes every month', 'Full community conversations', 'Session recordings & resources'],
       },
       {
         id: 'premium', name: 'Cypress', monthly: premiumPrice, annual: Math.round(premiumPrice * 12 * 0.85), cta: 'Choose Cypress',
         blurb: 'Cooking, community, and professional growth.',
-        features: ['Everything in Juniper', 'Monthly Career Lab with Hoda (resumes, interviews, AI & jobs)', 'Expert spotlight sessions, Live Rooms & challenges', '25% off HodaFit Workout Plans'],
+        features: ['Everything in Juniper', 'Monthly Career Lab with Hoda (resumes, interviews, AI & jobs)', 'Expert spotlight sessions, Live Rooms & challenges'],
       },
     ];
     const checkoutUrls = {
@@ -2445,7 +2444,6 @@ class Component extends DCLogic {
       { feature: 'Session recordings', free: '1 / mo (open session)', basic: '✓', premium: '✓' },
       { feature: 'Career Lab (with Hoda)', free: '—', basic: '—', premium: 'Monthly' },
       { feature: 'Expert spotlight sessions', free: '—', basic: 'Add a pass', premium: 'Included' },
-      { feature: 'HodaFit Workout Plans discount', free: '—', basic: '20%', premium: '25%' },
       { feature: 'Price', free: 'Free', basic: '$' + basicPrice + '/mo', premium: '$' + premiumPrice + '/mo' },
     ];
 
